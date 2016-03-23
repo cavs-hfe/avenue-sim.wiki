@@ -1,7 +1,7 @@
 ### Developer Documentation
 
-* [[Starting a New Project|new-project]]
 * [[Overview of CAVS Ped-Sim packages|package-overview]]
+* [[Starting a New Project|new-project]]
 * [[Importing CAVS Packages|import-cavs-packages]]
 * [[Importing Assets|import-assets]]
 * [[Creating Environments|create-environment]]
