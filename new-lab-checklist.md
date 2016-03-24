@@ -28,11 +28,15 @@ The first available modern VR display, the Oculus Rift is likely the first item 
 
 ### HTC Vive
 
+![HTC Vive](https://www.htcvive.com/managed-assets/shared/desktop/vive/product-family-steamlogo.png)
+
 $830, shipped from <https://www.htcvive.com/us/>
 
 The HTC Vive is similar to the Oculus in that the core of the system is a 3D head-mounted display. However, the Vive has a few key features that set it apart from the Rift and justify it's higher price point. First, the tracking system that comes with the Vive, based around their "Lighthouse" sensors, is able to cover a roughly 3m x 3m square area. This allows for a decent amount of movement while using the Vive. Second, it comes with tracked hand-held controllers. These controllers act as both hand position tracking and input for the simulator. Finally, the Vive headset itself contains a front-facing camera that is part of a feature called Chaperone that helps prevent you from running into furniture or other objects inside your capture volume.
 
 ### Samsung Gear VR
+
+![Gear VR](http://ecx.images-amazon.com/images/I/916%2Bqqjdl7L._SL1500_.jpg)
 
 $99, shipped from <https://www.oculus.com/en-us/gear-vr/> +
 Samsung Galaxy S6, S7, or Note 5, sold separately
