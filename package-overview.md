@@ -14,6 +14,8 @@ The Motion Tracking package contains all of the components responsible for track
 
 The Data Recording and Playback package contains all of the components responsible for recording data about an environment and playing the data back for analysis. 
 
+Read more [here](https://github.com/sweenr/ped-sim/wiki/Recording-and-Playback).
+
 ### Ambiance Package
 
 The Ambiance package contains components for background audio and managing the day/night cycle for an environment. 
