@@ -4,6 +4,7 @@
 
 ### Developer Documentation
 
+* [[Getting Started|getting-started]]
 * [[Starting a New Project|new-project]]
 * [[Overview of CAVS Ped-Sim packages|package-overview]]
 * [[Importing CAVS Packages|import-cavs-packages]]
